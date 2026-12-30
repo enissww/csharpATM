@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37930.15 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATM", "ATM.csproj", "{067374DA-0D1E-4795-8190-E99A9F6EF057}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATM1", "..\ATM1\ATM1.csproj", "{C536AC6C-BA8C-404A-89AB-1560F2411C68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{067374DA-0D1E-4795-8190-E99A9F6EF057}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{067374DA-0D1E-4795-8190-E99A9F6EF057}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{067374DA-0D1E-4795-8190-E99A9F6EF057}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{067374DA-0D1E-4795-8190-E99A9F6EF057}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C536AC6C-BA8C-404A-89AB-1560F2411C68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C536AC6C-BA8C-404A-89AB-1560F2411C68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C536AC6C-BA8C-404A-89AB-1560F2411C68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C536AC6C-BA8C-404A-89AB-1560F2411C68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3F70A98-D886-4D83-8B56-7C68C8E8DE5B}
+	EndGlobalSection
+EndGlobal
